@@ -15,10 +15,10 @@
   --accent-soft: #dcd8ff;
   --lime: #d4ff3a;       /* highlighter */
   --red: #e5484d;        /* only for Covdonors (blood) */
-  --display: "Bricolage Grotesque", "Geist", system-ui, sans-serif;
-  --sans: "Geist", system-ui, sans-serif;
-  --mono: "Geist Mono", ui-monospace, monospace;
-  --hand: "Bricolage Grotesque", "Geist", system-ui, sans-serif;
+  --display: "Big Shoulders Display", "Hanken Grotesk", system-ui, sans-serif;
+  --sans: "Hanken Grotesk", system-ui, sans-serif;
+  --mono: "Red Hat Mono", ui-monospace, monospace;
+  --hand: "Big Shoulders Display", "Hanken Grotesk", system-ui, sans-serif;
   --gutter: clamp(16px, 3vw, 40px);
   --radius: 14px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -1213,3 +1213,6 @@ body.is-wall .nav__clocks { display: none; }
   .wxm .is-on .die.lit { animation-duration: 1.6s; }
   .wxm .is-on .ecg { animation-duration: 1.3s; }
 }
+
+/* Poster type: Big Shoulders Display headlines are already condensed, so ease off the tight tracking */
+.hero h1, .head__title, .cs-title { letter-spacing: -.01em; }
