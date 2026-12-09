@@ -1262,3 +1262,21 @@ body.is-wall .nav__clocks { display: none; }
 .roll.is-vertical .fr__edge--t { left: calc(var(--W) * -.075); transform: translate(-50%, -50%) rotate(180deg); }
 .roll.is-vertical .fr__edge--b { right: calc(var(--W) * -.075); transform: translate(50%, -50%); }
 .roll.is-vertical .roll__hint { margin-top: 14px; }
+
+/* =========================================================
+   B-ROLL: under construction ticket
+   ========================================================= */
+.uc { min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding: 110px 0 60px; }
+.uc__wrap { display: grid; grid-template-columns: 1fr minmax(320px, 620px); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.uc__kicker { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.uc__title { font-family: var(--display); font-weight: 800; font-size: clamp(54px, 8vw, 120px); line-height: .9; letter-spacing: -.01em; margin: 10px 0 16px; }
+.uc__lead { color: var(--ink-2); font-size: 17px; max-width: 34ch; }
+.uc__cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.uc__stamp { color: #e5484d; border-color: #e5484d; }
+.uc__stamp b { font-size: 17px; letter-spacing: .02em; }
+.uc__pass { grid-area: auto; align-self: center; width: 100%; min-width: 0; transform: rotate(-2deg); }
+@media (max-width: 860px) {
+  .uc { padding-top: 96px; }
+  .uc__wrap { grid-template-columns: 1fr; }
+  .uc__pass { transform: none; }
+}

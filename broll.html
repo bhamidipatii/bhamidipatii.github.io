@@ -7,16 +7,16 @@
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <title>B-Roll · Aditya Bhamidipati</title>
-  <meta name="description" content="B-Roll: a roll of film from the road by Aditya Bhamidipati, 2022 to 2026." />
+  <meta name="description" content="B-Roll: photos from the road by Aditya Bhamidipati. Under construction." />
   <meta property="og:title" content="B-Roll · Aditya Bhamidipati" />
-  <meta property="og:description" content="B-Roll: a roll of film from the road by Aditya Bhamidipati, 2022 to 2026." />
+  <meta property="og:description" content="B-Roll: photos from the road by Aditya Bhamidipati. Under construction." />
   <script>try { if (sessionStorage.getItem("pt")) document.documentElement.classList.add("is-arriving"); } catch (e) {}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400..900&family=Hanken+Grotesk:wght@300..800&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261210001214" />
+  <link rel="stylesheet" href="styles.css?v=20261210001714" />
 </head>
-<body data-page="broll" class="is-roll">
+<body data-page="broll" class="is-uc">
   <div class="curtain" aria-hidden="true"></div>
   <div class="cursor" aria-hidden="true"><span>View</span></div>
 
@@ -38,31 +38,52 @@
     </div>
   </header>
 
-  <main>
-    <h1 class="sr-only">B-Roll: photos by Aditya Bhamidipati</h1>
-    <section class="roll" data-roll aria-label="A roll of film with 56 photos. Scroll to wind it; select a frame to open it.">
-      <div class="roll__pin">
-        <div class="roll__meta wrap mono"><span>Roll 01 · AB 400 · 56 exposures</span><span class="roll__count">Frame <b data-roll-n>01</b> / 56</span></div>
-        <div class="roll__stage">
-          <div class="roll__gate" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <div class="roll__strip" data-roll-strip></div>
+  <main class="uc">
+    <section class="uc__wrap wrap">
+      <div class="uc__copy">
+        <span class="mono uc__kicker">B-Roll</span>
+        <h1 class="uc__title">Still in the darkroom.</h1>
+        <p class="uc__lead">My photos from the road are being developed. This page is boarding soon.</p>
+        <div class="uc__cta">
+          <a class="btn btn--solid" href="index.html">Back home</a>
+          <a class="btn" href="https://vsco.co/bhamidipati-" target="_blank" rel="noopener">Meanwhile, on VSCO ↗</a>
         </div>
-        <p class="roll__hint mono" data-roll-hint aria-hidden="true">Scroll to wind the roll</p>
+      </div>
+      <div class="pass-wrap uc__pass">
+        <article class="pass" aria-label="Boarding pass: the B-Roll page is under construction">
+          <div class="pass__main">
+            <header class="pass__head mono"><span>Boarding pass</span><b>Flight AB 0056</b></header>
+            <div class="pass__route">
+              <div><div class="pass__code">CAM</div><div class="pass__city">Camera roll</div></div>
+              <div class="pass__fly">
+                <svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true">
+                  <path id="ucArc" class="arc" d="M6 44 Q100 -16 194 44"/>
+                  <path class="jet" d="M7 0 L2 -1 L-1 -5 L-3 -5 L-1 -1 L-5 -1 L-6 -3 L-7 -3 L-6 0 L-7 3 L-6 3 L-5 1 L-1 1 L-3 5 L-1 5 L2 1 Z">
+                    <animateMotion dur="4.5s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"><mpath href="#ucArc"/></animateMotion>
+                  </path>
+                </svg>
+              </div>
+              <div style="text-align:right"><div class="pass__code">WEB</div><div class="pass__city">This page</div></div>
+            </div>
+            <dl class="pass__grid">
+              <div><dt class="mono">Passenger</dt><dd>You</dd></div>
+              <div><dt class="mono">Class</dt><dd>Window seat</dd></div>
+              <div><dt class="mono">Frames</dt><dd>56 photos</dd></div>
+              <div><dt class="mono">Gate</dt><dd>Darkroom</dd></div>
+              <div><dt class="mono">Boarding</dt><dd>Soon</dd></div>
+              <div><dt class="mono">Status</dt><dd class="pass__status">Delayed · Developing</dd></div>
+            </dl>
+            <div class="arrived-stamp uc__stamp" aria-hidden="true"><small>Under</small><b>CONSTRUCTION</b></div>
+          </div>
+          <div class="pass__stub">
+            <span class="mono muted">CAM → WEB</span>
+            <div class="barcode" data-barcode="B-ROLL UNDER CONSTRUCTION"></div>
+            <b>B-R</b>
+          </div>
+        </article>
       </div>
     </section>
-
-    <a class="pg-next wrap" href="offclock.html" data-cursor="Next">
-      <span class="pg-next__k mono">Next page</span>
-      <span class="pg-next__t">Off the clock <i aria-hidden="true">→</i></span>
-    </a>
   </main>
-
-  <div class="br-lb" data-br-lb role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-    <figure class="br-lb__fig"><img alt="" /><figcaption class="mono"><span data-lb-num></span></figcaption></figure>
-    <button class="br-lb__btn br-lb__prev" data-lb-prev aria-label="Previous photo">←</button>
-    <button class="br-lb__btn br-lb__next" data-lb-next aria-label="Next photo">→</button>
-    <button class="br-lb__close mono" data-lb-close aria-label="Close">Close ✕</button>
-  </div>
 
   <!-- ========== CONTACT ========== -->
   <footer class="footer" id="contact">
@@ -88,7 +109,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="main.js?v=20261210001214"></script>
-  <script src="broll.js?v=20261210001214"></script>
+  <script src="main.js?v=20261210001714"></script>
 </body>
 </html>
