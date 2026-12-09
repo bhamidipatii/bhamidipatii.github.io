@@ -7,16 +7,16 @@
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <title>B-Roll · Aditya Bhamidipati</title>
-  <meta name="description" content="B-Roll: photos from the road by Aditya Bhamidipati, 2022 to 2026." />
+  <meta name="description" content="B-Roll: a roll of film from the road by Aditya Bhamidipati, 2022 to 2026." />
   <meta property="og:title" content="B-Roll · Aditya Bhamidipati" />
-  <meta property="og:description" content="B-Roll: photos from the road by Aditya Bhamidipati, 2022 to 2026." />
+  <meta property="og:description" content="B-Roll: a roll of film from the road by Aditya Bhamidipati, 2022 to 2026." />
   <script>try { if (sessionStorage.getItem("pt")) document.documentElement.classList.add("is-arriving"); } catch (e) {}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400..900&family=Hanken+Grotesk:wght@300..800&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261127103604" />
+  <link rel="stylesheet" href="styles.css?v=20261210001214" />
 </head>
-<body data-page="broll" class="is-wall">
+<body data-page="broll" class="is-roll">
   <div class="curtain" aria-hidden="true"></div>
   <div class="cursor" aria-hidden="true"><span>View</span></div>
 
@@ -33,16 +33,29 @@
         <a href="about.html" target="_blank" rel="noopener">About</a>
         <a href="broll.html" target="_blank" rel="noopener">B-Roll</a>
         <a href="offclock.html" target="_blank" rel="noopener">Off&nbsp;clock</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="wall" data-wall data-cursor="Drag" aria-label="Photo wall. Scroll, swipe or drag to move around in any direction; click a photo to open it.">
+  <main>
     <h1 class="sr-only">B-Roll: photos by Aditya Bhamidipati</h1>
-    <div class="wall__track" data-wall-track></div>
+    <section class="roll" data-roll aria-label="A roll of film with 56 photos. Scroll to wind it; select a frame to open it.">
+      <div class="roll__pin">
+        <div class="roll__meta wrap mono"><span>Roll 01 · AB 400 · 56 exposures</span><span class="roll__count">Frame <b data-roll-n>01</b> / 56</span></div>
+        <div class="roll__stage">
+          <div class="roll__gate" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="roll__strip" data-roll-strip></div>
+        </div>
+        <p class="roll__hint mono" data-roll-hint aria-hidden="true">Scroll to wind the roll</p>
+      </div>
+    </section>
+
+    <a class="pg-next wrap" href="offclock.html" data-cursor="Next">
+      <span class="pg-next__k mono">Next page</span>
+      <span class="pg-next__t">Off the clock <i aria-hidden="true">→</i></span>
+    </a>
   </main>
-  <p class="wall-hint mono" data-wall-hint aria-hidden="true"><span>Scroll or drag in any direction</span><i>↕ ↔</i></p>
 
   <div class="br-lb" data-br-lb role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
     <figure class="br-lb__fig"><img alt="" /><figcaption class="mono"><span data-lb-num></span></figcaption></figure>
@@ -51,7 +64,22 @@
     <button class="br-lb__close mono" data-lb-close aria-label="Close">Close ✕</button>
   </div>
 
-  
+  <!-- ========== CONTACT ========== -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="board" data-board="SAY HELLO" aria-label="Say hello"></div>
+      <a class="footer__mail" href="mailto:abhamidipatii@gmail.com" data-copy="abhamidipatii@gmail.com" data-cursor="Copy">abhamidipatii@gmail.com</a>
+      <div><span class="footer__note hand">or let’s argue about Rajamouli vs Nolan →</span></div>
+      <div class="footer__row">
+        <nav>
+          <a href="https://www.linkedin.com/in/bhamidipatiii/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://www.instagram.com/bhamidipati_" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://vsco.co/bhamidipati-" target="_blank" rel="noopener">VSCO ↗</a>
+        </nav>
+        <span class="footer__clocks mono">BOM <b data-clock="Asia/Kolkata">--</b> · SFO <b data-clock="America/Los_Angeles">--</b></span>
+      </div>
+    </div>
+  </footer>
 
   <div class="lightbox" role="dialog" aria-label="Image viewer"><img alt="" /><p class="mono"></p></div>
   <div class="toast" role="status">Email copied ✓</div>
@@ -60,7 +88,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="main.js?v=20261127103604"></script>
-  <script src="broll.js?v=20261127103604"></script>
+  <script src="main.js?v=20261210001214"></script>
+  <script src="broll.js?v=20261210001214"></script>
 </body>
 </html>

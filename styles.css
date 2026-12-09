@@ -1216,3 +1216,49 @@ body.is-wall .nav__clocks { display: none; }
 
 /* Poster type: Big Shoulders Display headlines are already condensed, so ease off the tight tracking */
 .hero h1, .head__title, .cs-title { letter-spacing: -.01em; }
+
+/* =========================================================
+   B-ROLL as a roll of film: frames develop from negative to photo at the gate
+   ========================================================= */
+.roll { position: relative; --W: 600px; --H: 400px; }
+.roll__pin { height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding-top: 64px; overflow: hidden; }
+.roll__meta { display: flex; justify-content: space-between; gap: 12px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.roll__count b { color: var(--ink); font-weight: 500; font-size: 15px; letter-spacing: .04em; }
+.roll__stage { position: relative; }
+.roll__strip { position: relative; display: flex; align-items: center; gap: 14px; width: max-content; will-change: transform;
+  padding: calc(var(--H) * .22) calc(50vw - var(--W) / 2); background: #171512; box-shadow: 0 30px 60px -30px rgba(0,0,0,.55); }
+.roll__strip::before, .roll__strip::after { content: ""; position: absolute; left: 0; right: 0; height: 14px; background: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724%27 height=%2714%27%3E%3Crect x=%276%27 y=%270%27 width=%2712%27 height=%2714%27 rx=%273%27 fill=%27%23f3f2ec%27/%3E%3C/svg%3E") repeat-x; background-size: 24px 14px; opacity: .9; }
+.roll__strip::before { top: calc(var(--H) * .06); }
+.roll__strip::after { bottom: calc(var(--H) * .06); }
+.fr { position: relative; flex: none; width: var(--W); height: var(--H); padding: 0; border: 0; background: none; cursor: zoom-in; }
+.fr__win { position: absolute; inset: 0; overflow: hidden; border-radius: 3px; background: #0b0a09; }
+.fr__win img { position: absolute; left: 50%; top: 50%; width: 100%; height: 100%; object-fit: cover; transform: translate(-50%, -50%); transform-origin: 50% 50%; }
+.fr--tall .fr__win img { width: var(--H); height: var(--W); transform: translate(-50%, -50%) rotate(90deg); }
+.fr__mask { position: absolute; inset: 0; background: #d9822b; mix-blend-mode: multiply; opacity: .62; pointer-events: none; }
+.fr__edge { position: absolute; left: 4px; font-size: 10px; letter-spacing: .14em; color: #e8a33d; white-space: nowrap; pointer-events: none; }
+.fr__edge--t { top: calc(var(--H) * -.14 + 6px); }
+.fr__edge--b { bottom: calc(var(--H) * -.14 + 6px); }
+.fr:hover .fr__win, .fr:focus-visible .fr__win { outline: 2px solid var(--lime); outline-offset: 3px; }
+.roll__gate { position: absolute; left: 50%; top: 50%; z-index: 2; width: calc(var(--W) + 26px); height: calc(var(--H) + 26px); transform: translate(-50%, -50%); pointer-events: none; }
+.roll__gate i { position: absolute; width: 22px; height: 22px; border: 2px solid var(--lime); }
+.roll__gate i:nth-child(1) { left: 0; top: 0; border-right: 0; border-bottom: 0; }
+.roll__gate i:nth-child(2) { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+.roll__gate i:nth-child(3) { left: 0; bottom: 0; border-right: 0; border-top: 0; }
+.roll__gate i:nth-child(4) { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+.roll__hint { text-align: center; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); transition: opacity .6s; }
+.roll__hint.is-gone { opacity: 0; }
+@media (hover: hover) { .fr { cursor: none; } }
+
+/* phones: the roll runs top to bottom and develops as each frame crosses the middle of the screen */
+.roll.is-vertical .roll__pin { height: auto; display: block; padding: 76px 0 40px; overflow: visible; }
+.roll.is-vertical .roll__meta { position: sticky; top: 64px; z-index: 3; padding-top: 10px; padding-bottom: 10px; background: var(--paper); }
+.roll.is-vertical .roll__gate { display: none; }
+.roll.is-vertical .roll__strip { flex-direction: column; margin: 0 auto; gap: 12px; padding: calc(50vh - var(--H) / 2) calc(var(--W) * .15); }
+.roll.is-vertical .roll__strip::before, .roll.is-vertical .roll__strip::after { top: 0; bottom: 0; left: auto; right: auto; width: 12px; height: auto;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2712%27 height=%2722%27%3E%3Crect x=%270%27 y=%275%27 width=%2712%27 height=%2712%27 rx=%273%27 fill=%27%23f3f2ec%27/%3E%3C/svg%3E") repeat-y; background-size: 12px 22px; }
+.roll.is-vertical .roll__strip::before { left: calc(var(--W) * .035); }
+.roll.is-vertical .roll__strip::after { right: calc(var(--W) * .035); }
+.roll.is-vertical .fr__edge { top: 50%; bottom: auto; left: auto; writing-mode: vertical-rl; font-size: 9px; }
+.roll.is-vertical .fr__edge--t { left: calc(var(--W) * -.075); transform: translate(-50%, -50%) rotate(180deg); }
+.roll.is-vertical .fr__edge--b { right: calc(var(--W) * -.075); transform: translate(50%, -50%); }
+.roll.is-vertical .roll__hint { margin-top: 14px; }
