@@ -7,16 +7,16 @@
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <title>B-Roll · Aditya Bhamidipati</title>
-  <meta name="description" content="B-Roll: photos from the road by Aditya Bhamidipati. Under construction." />
+  <meta name="description" content="B-Roll: photos from the road by Aditya Bhamidipati, orbiting a 3D camera." />
   <meta property="og:title" content="B-Roll · Aditya Bhamidipati" />
-  <meta property="og:description" content="B-Roll: photos from the road by Aditya Bhamidipati. Under construction." />
+  <meta property="og:description" content="B-Roll: photos from the road by Aditya Bhamidipati, orbiting a 3D camera." />
   <script>try { if (sessionStorage.getItem("pt")) document.documentElement.classList.add("is-arriving"); } catch (e) {}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..800&family=Inter:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Geist+Pixel&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261211140826" />
+  <link rel="stylesheet" href="styles.css?v=20261218123800" />
 </head>
-<body data-page="broll" class="is-uc">
+<body data-page="broll" class="is-orb">
   <div class="curtain" aria-hidden="true"></div>
   <div class="cursor" aria-hidden="true"><span>View</span></div>
 
@@ -33,74 +33,39 @@
         <a href="about.html" target="_blank" rel="noopener">About</a>
         <a href="broll.html" target="_blank" rel="noopener">B-Roll</a>
         <a href="offclock.html" target="_blank" rel="noopener">Off&nbsp;clock</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="uc">
-    <section class="uc__wrap wrap">
-      <div class="uc__copy">
-        <span class="mono uc__kicker">B-Roll</span>
-        <h1 class="uc__title">Still in the darkroom.</h1>
-        <p class="uc__lead">My photos from the road are being developed. This page is boarding soon.</p>
-        <div class="uc__cta">
-          <a class="btn btn--solid" href="index.html">Back home</a>
-          <a class="btn" href="https://vsco.co/bhamidipati-" target="_blank" rel="noopener">Meanwhile, on VSCO ↗</a>
-        </div>
-      </div>
-      <div class="pass-wrap uc__pass">
-        <article class="pass" aria-label="Boarding pass: the B-Roll page is under construction">
-          <div class="pass__main">
-            <header class="pass__head mono"><span>Boarding pass</span><b>Flight AB 0056</b></header>
-            <div class="pass__route">
-              <div><div class="pass__code">CAM</div><div class="pass__city">Camera roll</div></div>
-              <div class="pass__fly">
-                <svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true">
-                  <path id="ucArc" class="arc" d="M6 44 Q100 -16 194 44"/>
-                  <path class="jet" d="M7 0 L2 -1 L-1 -5 L-3 -5 L-1 -1 L-5 -1 L-6 -3 L-7 -3 L-6 0 L-7 3 L-6 3 L-5 1 L-1 1 L-3 5 L-1 5 L2 1 Z">
-                    <animateMotion dur="4.5s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"><mpath href="#ucArc"/></animateMotion>
-                  </path>
-                </svg>
-              </div>
-              <div style="text-align:right"><div class="pass__code">WEB</div><div class="pass__city">This page</div></div>
-            </div>
-            <dl class="pass__grid">
-              <div><dt class="mono">Passenger</dt><dd>You</dd></div>
-              <div><dt class="mono">Class</dt><dd>Window seat</dd></div>
-              <div><dt class="mono">Frames</dt><dd>56 photos</dd></div>
-              <div><dt class="mono">Gate</dt><dd>Darkroom</dd></div>
-              <div><dt class="mono">Boarding</dt><dd>Soon</dd></div>
-              <div><dt class="mono">Status</dt><dd class="pass__status">Delayed · Developing</dd></div>
-            </dl>
-            <div class="arrived-stamp uc__stamp" aria-hidden="true"><small>Under</small><b>CONSTRUCTION</b></div>
-          </div>
-          <div class="pass__stub">
-            <span class="mono muted">CAM → WEB</span>
-            <div class="barcode" data-barcode="B-ROLL UNDER CONSTRUCTION"></div>
-            <b>B-R</b>
-          </div>
-        </article>
-      </div>
-    </section>
+  <main class="orb" aria-label="B-Roll photo orbit">
+    <h1 class="orb__title">
+      <span class="orb__l">Through my</span>
+      <span class="orb__r"><span class="px">lens</span><i class="orb__sticker">56 frames</i></span>
+    </h1>
+    <div class="orb__stage" data-cursor="Drag" tabindex="0" aria-label="Photo ring. Drag, scroll or use arrow keys to spin. Enter opens the front photo.">
+      <div class="orb__load mono" aria-hidden="true"><b class="px" data-orb-pct>00</b><span>% · Loading the camera</span></div>
+      <div class="orb__scene"><div class="orb__world">
+        <canvas class="orb__model" aria-hidden="true"></canvas>
+        <div class="orb__ring"></div>
+      </div></div>
+    </div>
+    <div class="orb__foot wrap">
+      <div class="orb__count"><b class="px" data-orb-now>01</b><span>/ 56</span></div>
+      <div class="orb__pill"><span class="orb__pill-k">B-Roll</span><span class="orb__pill-t"><span>Drag to orbit · Scroll to spin · Tap a frame to open · </span><span aria-hidden="true">Drag to orbit · Scroll to spin · Tap a frame to open · </span></span></div>
+      <p class="orb__note">Frames from the road: India, the US and everywhere in between. Every one of them now orbits the kind of camera that took it.</p>
+    </div>
+    <p class="orb__credit mono"><a href="https://sketchfab.com/3d-models/fujifilm-x-t3-with-18-55mm-lens-3137e2c26cab47538f7c3e75aa80af49" target="_blank" rel="noopener">3D model: Fujifilm X-T3 by thelogicmatrix</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a></p>
+    <div class="orb__lb" hidden>
+      <button class="orb__lb-x mono" type="button">Close</button>
+      <button class="orb__lb-nav orb__lb-prev" type="button" aria-label="Previous photo">←</button>
+      <figure><img alt="" /><figcaption class="mono"><b class="px" data-orb-lb-n>01</b> / 56</figcaption></figure>
+      <button class="orb__lb-nav orb__lb-next" type="button" aria-label="Next photo">→</button>
+    </div>
   </main>
 
-  <!-- ========== CONTACT ========== -->
-  <footer class="footer" id="contact">
-    <div class="wrap">
-      <div class="board" data-board="SAY HELLO" aria-label="Say hello"></div>
-      <a class="footer__mail" href="mailto:abhamidipatii@gmail.com" data-copy="abhamidipatii@gmail.com" data-cursor="Copy">abhamidipatii@gmail.com</a>
-      <div><span class="footer__note hand">or let’s argue about Rajamouli vs Nolan →</span></div>
-      <div class="footer__row">
-        <nav>
-          <a href="https://www.linkedin.com/in/bhamidipatiii/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://www.instagram.com/bhamidipati_" target="_blank" rel="noopener">Instagram ↗</a>
-          <a href="https://vsco.co/bhamidipati-" target="_blank" rel="noopener">VSCO ↗</a>
-        </nav>
-        <span class="footer__clocks mono">BOM <b data-clock="Asia/Kolkata">--</b> · SFO <b data-clock="America/Los_Angeles">--</b></span>
-      </div>
-    </div>
-  </footer>
+
+  
 
   <div class="lightbox" role="dialog" aria-label="Image viewer"><img alt="" /><p class="mono"></p></div>
   <div class="toast" role="status">Email copied ✓</div>
@@ -109,6 +74,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="main.js?v=20261211140826"></script>
+  <script src="main.js?v=20261218123800"></script>
+  <script type="module" src="broll.js?v=20261218123800"></script>
 </body>
 </html>
