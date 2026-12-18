@@ -14,7 +14,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..800&family=Inter:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Geist+Pixel&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261218123800" />
+  <link rel="stylesheet" href="styles.css?v=20261218124409" />
+  <link rel="preload" href="images/broll/camera-poster.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="models/fujifilm-xt3.usdz" as="fetch" crossorigin />
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.187.0/+esm" crossorigin />
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/loaders/USDLoader.js/+esm" crossorigin />
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/environments/RoomEnvironment.js/+esm" crossorigin />
 </head>
 <body data-page="broll" class="is-orb">
   <div class="curtain" aria-hidden="true"></div>
@@ -46,6 +51,7 @@
     <div class="orb__stage" data-cursor="Drag" tabindex="0" aria-label="Photo ring. Drag, scroll or use arrow keys to spin. Enter opens the front photo.">
       <div class="orb__load mono" aria-hidden="true"><b class="px" data-orb-pct>00</b><span>% · Loading the camera</span></div>
       <div class="orb__scene"><div class="orb__world">
+        <img class="orb__poster" src="images/broll/camera-poster.webp" alt="" aria-hidden="true" fetchpriority="high" />
         <canvas class="orb__model" aria-hidden="true"></canvas>
         <div class="orb__ring"></div>
       </div></div>
@@ -74,7 +80,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="main.js?v=20261218123800"></script>
-  <script type="module" src="broll.js?v=20261218123800"></script>
+  <script src="main.js?v=20261218124409"></script>
+  <script type="module" src="broll.js?v=20261218124409"></script>
 </body>
 </html>

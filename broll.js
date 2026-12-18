@@ -148,6 +148,7 @@ function makeModel() {
       const s = 2.0 / Math.max(dim.x, dim.y, dim.z); pivot.scale.setScalar(s);
       pivot.add(model);
       canvas.classList.add("ready"); loadEl?.classList.add("is-done");
+      document.querySelector(".orb__poster")?.classList.add("is-gone"); // live 3D takes over from the still
       warmPhotos();
     });
     }).catch(() => loadEl?.classList.add("is-done"));
